@@ -1,0 +1,279 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #999494;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+.phone {
+    width: 370px;
+    height: 750px;
+
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    background: #171717;
+    padding: 9px;
+
+    border-radius: 38px;
+}
+
+.phone-screen {
+    height: 100%;
+    width: 100%;
+    background-image: url("wallpaper.jpg");
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    border-radius: 30px;
+    position: relative;
+    background-repeat:no-repeat;
+}
+
+.status-bar {
+    height: 30px;
+    padding: 7px 15px;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 12px;
+}
+
+.status-right {
+    display: flex;
+    gap: 6px;
+}
+
+.screen {
+    width: 100%;
+    height: 100%;
+}
+
+.hidden {
+    display: none;
+}
+
+.lock-screen {
+    background: transparent;
+    padding-top: 160px;
+    text-align: center;
+}
+
+.lock-time {
+    font-size: 60px;
+}
+
+.lock-date {
+    margin-top: 3px;
+    font-size: 14px;
+}
+
+#unlock-button {
+    margin-top: 50px;
+    padding: 9px 24px;
+
+    background: white;
+    border: 1px solid #555;
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+.home-screen {
+    padding: 45px 20px 20px;
+    background: transparent;
+}
+
+.home-top {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 27px 12px;
+}
+
+.app {
+    border: 0;
+    background: transparent;
+
+    font-family: Arial, sans-serif;
+    color: #222;
+
+    cursor: pointer;
+
+    text-align: center;
+}
+
+.app span {
+    display: block;
+    margin-top: 6px;
+    font-size: 11px;
+}
+
+.app-icon {
+    width: 52px;
+    height: 52px;
+
+    margin: auto;
+
+    border: 1px solid #777;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.chrome-icon {
+    background: #eee;
+}
+
+.instagram-icon {
+    background: #c8c8c8;
+}
+
+.calculator-icon {
+    background: #aaa;
+}
+
+.clock-icon {
+    background: #eee;
+}
+
+.gallery-icon {
+    background: #c1c1c1;
+}
+
+.settings-icon {
+    background: #aaa;
+}
+
+.pulse-icon {
+    background: #222;
+    color: white;
+}
+
+.app:hover .app-icon {
+    margin-top: 2px;
+}
+
+.dock-button:hover {
+    margin-top: -2px;
+}
+
+.home-dock {
+    position: absolute;
+    bottom: 18px;
+    left: 25px;
+
+    width: calc(100% - 50px);
+    height: 63px;
+
+    background: #eee;
+    border: 1px solid #aaa;
+    border-radius: 17px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.dock-button {
+    width: 43px;
+    height: 43px;
+
+    background: white;
+    border: 1px solid #999;
+    border-radius: 10px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.app-screen {
+    background: #f1f1f1;
+    padding-top: 30px;
+}
+
+.app-header {
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+
+    border-bottom: 1px solid #bbb;
+    background: #ddd;
+
+    padding-left: 10px;
+}
+
+.app-header h2 {
+    margin: 0 0 0 8px;
+    font-size: 18px;
+}
+
+#back-button {
+    border: 0;
+    background: none;
+
+    font-size: 28px;
+    cursor: pointer;
+}
+
+#app-content {
+    height: calc(100% - 52px);
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.phone-nav {
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+
+    width: 100%;
+
+    text-align: center;
+}
+
+#home-button {
+    width: 45px;
+    height: 5px;
+
+    border: 0;
+    border-radius: 5px;
+
+    background: #222;
+
+    font-size: 0;
+}
+
+
+@media (max-width: 500px) {
+    .phone {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border-radius: 0;
+    }
+
+    .phone-screen {
+        border-radius: 0;
+    }
+}
