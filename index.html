@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pocket OS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <main class="phone">
+
+            <div class="phone-screen">
+
+                <div class="status-bar">
+                    <span id="phone-time">12:00</span>
+                    <div class="status-right">
+                        <span>~~~</span>
+                        <span>Wifi</span>
+                        <span id="battery">100%</span>
+                    </div>
+                </div>
+
+                <section id="lock-screen" class="screen lock-screen">
+                    <div class="lock-date" id="lockdate">Wednesday, December 24</div>
+                    <div class="lock-time" id="locktime">12:00</div>
+
+                    <button id="unlock-button">Unlock</button>
+                </section>
+
+                <section id="home-screen" class="screen home-screen hidden">
+
+                    <div class="home-top">
+                        <span id="home-time">12:00</span>
+                        <span>100%</span>
+                    </div>
+
+                    <div class="app-grid">
+                         
+                        <button class="app" data-app="chrome">
+                            <div class="app-icon chrome-icon">C</div>
+                            <span>Chrome</span>
+                        </button>
+
+                        <button class="app" data-app="instagram">
+                            <div class="app-icon instagram-icon">I</div>
+                            <span>Instagram</span>
+                        </button>
+
+                        <button class="app" data-app="calculator">
+                            <div class="app-icon calculator-icon">+</div>
+                            <span>Calculator</span>
+                        </button>
+                        
+                        <button class="app" data-app="clock">
+                            <div class="app-icon clock-icon">Cl</div>
+                            <span>Cl</span>
+                        </button>
+                        
+                        <button class="app" data-app="gallery">
+                            <div class="app-icon gallery-icon">G</div>
+                            <span>Gallery</span>
+                        </button>
+
+                        <button class="app" data-app="settings">
+                            <div class="app-icon settings-icon">S</div>
+                            <span>Settings</span>
+                        </button>
+
+                        <button class="app pulse-app" data-app="pulse">
+                            <div class="app-icon pulse-icon">P</div>
+                            <span>Pulse</span>
+                        </button>
+
+                        </div>
+
+
+                        <div class="home-dock">
+                            <button class="dock-button" data-app="chrome">C</button>
+                            <button class="dock-button" data-app="calculator">+</button>
+                            <button class="dock-button" data-app="pulse">P</button>
+                        
+                    </div>
+                </section>
+
+                <section id="app-screen" class="screen app-screen hidden">
+
+                    <div class="app-header">
+                        <button id="back-button"><</button>
+                        <h2 id="app-title">App</h2>
+                    </div>
+
+                    <div id="app-content"></div>
+                </section>
+
+                <div id="phone-nav" class="phone-nav hidden">
+                    <button id="home-button">~</button>
+                </div>
+            </div>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
